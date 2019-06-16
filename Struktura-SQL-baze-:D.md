@@ -1,0 +1,1 @@
+![DijagramBaze](https://user-images.githubusercontent.com/25158653/59569731-f19e9080-908d-11e9-9977-b384d515eede.png)
